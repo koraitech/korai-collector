@@ -32,4 +32,33 @@ entries:
     urls:
     - https://koraitech.github.io/korai-collector/korai-collector-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-14T11:35:42.073115293+01:00"
+  korai-installation:
+  - apiVersion: v2
+    created: "2026-12-15T10:01:22.0956931+01:00"
+    dependencies:
+    - condition: operator.install
+      name: opentelemetry-operator
+      repository: https://open-telemetry.github.io/opentelemetry-helm-charts
+      version: 0.131.0
+    - name: korai-operator-check
+      repository: file://../korai-operator-check
+      version: 0.1.0
+    description: Install or verify the OpenTelemetry Operator before deploying Korai
+      collectors with Argo CD
+    digest: 4f9e8494a46aca8d2df0bfd8c6ae2341b61e76eec4df0b2b3568a7d4298b1398
+    name: korai-installation
+    type: application
+    urls:
+    - https://koraitech.github.io/korai-collector/korai-installation-0.1.0.tgz
+    version: 0.1.0
+  korai-operator-check:
+  - apiVersion: v2
+    created: "2026-12-15T10:01:22.096039151+01:00"
+    description: Early sync checks for the Korai installation applications
+    digest: ebe9ca6035c6928dd8ac8d1fd14a988253f05284e3a353d782e2a47fee1521b9
+    name: korai-operator-check
+    type: application
+    urls:
+    - https://koraitech.github.io/korai-collector/korai-operator-check-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-12-15T10:01:22.089543081+01:00"
