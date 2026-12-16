@@ -21,6 +21,13 @@ With Argo CD, use `https://koraitech.github.io/korai-collector` as the Helm repo
 
 Run `helm show readme korai/korai-collector --version 0.1.0` for topology and migration instructions. The chart package includes documentation for the optional scraper and its Secret references, along with third-party licenses and notices.
 
+## Preview the standalone infrastructure collector
+
+Version `0.1.1-alpha.1` is a prerelease. It lets GitOps manage a standalone
+central collector with values for its pipelines, ServiceAccount, RBAC and CSI
+mounts. Pin this version explicitly when evaluating it in staging. The stable
+install above continues to use `0.1.0`.
+
 ## Prepare the Operator with Argo CD
 
 Pull the matching installer package and run its read-only discovery helper against the target cluster.
