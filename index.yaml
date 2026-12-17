@@ -4,6 +4,37 @@ entries:
   - annotations:
       artifacthub.io/category: monitoring-logging
       artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Korai
+          url: https://korai.tech
+    apiVersion: v2
+    appVersion: 0.166.0
+    created: "2026-12-17T11:04:30.174854799+01:00"
+    dependencies:
+    - condition: kube-state-metrics.enabled
+      name: kube-state-metrics
+      repository: https://prometheus-community.github.io/helm-charts
+      version: 5.37.0
+    description: Collect and export Kubernetes telemetry to Korai with OpenTelemetry
+    digest: 96d31cf1d834c1330b5bddc672248488e83ce2c8cf615bd67bf262a93ba203cb
+    home: https://korai.tech
+    icon: https://docs.korai.tech/favicon.svg
+    keywords:
+    - korai
+    - opentelemetry
+    - otel-collector
+    - observability
+    maintainers:
+    - name: Korai
+      url: https://korai.tech
+    name: korai-collector
+    type: application
+    urls:
+    - https://koraitech.github.io/korai-collector/korai-collector-0.1.1.tgz
+    version: 0.1.1
+  - annotations:
+      artifacthub.io/category: monitoring-logging
+      artifacthub.io/license: Apache-2.0
       artifacthub.io/links: "- name: Korai\n  url: https://korai.tech\n"
     apiVersion: v2
     appVersion: 0.166.0
@@ -58,4 +89,4 @@ entries:
     urls:
     - https://koraitech.github.io/korai-collector/korai-operator-check-0.1.0.tgz
     version: 0.1.0
-generated: '2026-12-16T16:12:12.097769754+01:00'
+generated: "2026-12-17T11:04:30.169159121+01:00"
